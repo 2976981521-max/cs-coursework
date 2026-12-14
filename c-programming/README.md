@@ -22,12 +22,12 @@ C 语言程序设计基础课程的作业与实验集合，按主题从基础语
 | Directory / 目录 | Topics / 主题 | Files / 文件 |
 | :--- | :--- | :--- |
 | [`labs/lab02/`](labs/lab02/), [`labs/lab03/`](labs/lab03/) | Character & ASCII formatted I/O / 字符与 ASCII 格式化输入输出 | `t4.c` |
-| [`labs/lab06/`](labs/lab06/) | Loops, GPA calculator, patterns & multiplication table / 循环与控制流 | `t2.c`–`t5.c`, `t7.c` |
+| [`labs/lab06/`](labs/lab06/) | Loops, GPA calculator, patterns & primality test / 循环、绩点计算、图形与素数判断 | `t2.c`–`t5.c`, `t7.c` |
 | [`labs/lab07/`](labs/lab07/) | Array-based stack simulation & array operations / 数组操作与栈模拟 | `t1.c`–`t4.c` |
 | [`labs/lab08/`](labs/lab08/) | Functions & multi-file header compilation (`digit.h`/`isdigit.c`) / 函数与多文件编译 | `t1.c`–`t3.c`, `t4/` |
 | [`labs/lab10/`](labs/lab10/) | C strings & word processing / 字符串处理 | `t3.c`, `t5.c` |
-| [`labs/lab11/`](labs/lab11/) | Structs (`Point`/`Triangle`, `Date` next-day, student records) & arrays / 结构体应用 | `t1.c`–`t4.c` |
-| [`labs/lab12/`](labs/lab12/) | Pointers & array summation / 指针操作 | `t4.c` |
+| [`labs/lab11/`](labs/lab11/) | Structs (`Point`/`Triangle`, `Date` next-day, student records) & `enum` / 结构体与枚举应用 | `t1.c`–`t4.c` |
+| [`labs/lab12/`](labs/lab12/) | Command-line arguments (`argc`/`argv`) integer range summation / 命令行参数区间求和 | `t4.c` |
 | [`labs/lab13/`](labs/lab13/) | Text file copy/append and binary file reading (`sample.bin`) / 文本与二进制文件读写 | `t1/`, `t2/`, `t3/` |
 | [`labs/lab14/`](labs/lab14/) | Dynamic memory allocation & linked-list file records (`record.txt`) / 动态内存与链表文件存取 | `t1.c`, `t2.c`, `t3/` |
 

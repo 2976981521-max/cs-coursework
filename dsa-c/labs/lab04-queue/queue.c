@@ -18,6 +18,8 @@ bool CreateQueue(Queue *queue, int size)
 bool IsEmpty(Queue *queue)
 {
     // Your code
+    if (queue == NULL)
+        return true;
     return queue->counter == 0;
 }
 bool IsFull(Queue *queue)
@@ -52,7 +54,7 @@ bool Dequeue(Queue *queue, double *x)
 void DisplayQueue(Queue *queue)
 {
     // Your code
-    if (IsEmpty(queue))
+    if (queue == NULL || IsEmpty(queue))
         return;
 
     // use index to traversal queue
@@ -67,6 +69,8 @@ void DisplayQueue(Queue *queue)
 void DestroyQueue(Queue **queue)
 {
     // Your code
+    if (queue == NULL || *queue == NULL)
+        return;
 
     // free array, structure and point queue to NULL
     free((*queue)->values);

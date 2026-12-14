@@ -26,7 +26,7 @@ bool IsEmpty(Stack *stack)
 {
     // TODO: check if the stack id empty or not
     // empty:return true, not empty:return false
-    if (stack->top == -1)
+    if (stack == NULL || stack->top == -1)
         return true;
     return false;
 }
@@ -65,7 +65,7 @@ bool Top(Stack *stack, double *x)
 void DisplayStack(Stack *stack)
 {
     // TODO:print out all the values in stack
-    if (IsEmpty(stack))
+    if (stack == NULL || IsEmpty(stack))
         return;
     for (int i = 0; i <= stack->top; i++)
         printf("%lf\n", stack->values[i]);
@@ -74,6 +74,8 @@ void DisplayStack(Stack *stack)
 void DestroyStack(Stack **stack)
 {
     // TODO:clear the stack and free the allocated memory
+    if (stack == NULL || *stack == NULL)
+        return;
     free((*stack)->values);
     free(*stack);
     *stack = NULL;

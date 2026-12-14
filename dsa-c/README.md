@@ -18,7 +18,7 @@ Implementations of core linear and tree data structures, sorting benchmarks, and
 | [`labs/lab04-queue/`](labs/lab04-queue/) | Circular Queue / 循环队列 | Enqueue, dequeue, full/empty checks — $O(1)$ operations |
 | [`labs/lab06-sorting-basics/`](labs/lab06-sorting-basics/) | Sorting Benchmarks I / 基础与归并排序 | Bubble Sort & Insertion Sort $O(n^2)$ vs. Merge Sort $O(n \log n)$ timing |
 | [`labs/lab07-quicksort/`](labs/lab07-quicksort/) | QuickSort & Variants / 快速排序及变体 | Median-of-three QuickSort + 3 standalone variants in `variants/` (`v1` two-way, `v2` sentinel + insertion cutoff, `v3` three-way partition for duplicates) — $O(n \log n)$ avg |
-| [`labs/lab08-heap-sort/`](labs/lab08-heap-sort/) | Binary Heap & HeapSort / 堆与堆排序 | Heap insert, delete-max/min, in-place HeapSort — $O(n \log n)$ |
+| [`labs/lab08-heap-sort/`](labs/lab08-heap-sort/) | Binary Heap & HeapSort / 堆与堆排序 | Max-heap insert, delete-max, in-place HeapSort — $O(n \log n)$ |
 | [`labs/lab09-bst/`](labs/lab09-bst/) | Binary Search Tree / 二叉搜索树 | Insert, delete, search, destroy, ASCII tree visualization — $O(h)$ |
 | [`labs/lab10-avl/`](labs/lab10-avl/) | AVL Self-Balancing Tree / AVL 平衡树 | Insert, delete with LL/RR/LR/RL rotations, height balance — $O(\log n)$ |
 
@@ -36,8 +36,8 @@ Implementations of core linear and tree data structures, sorting benchmarks, and
 Compile any standalone file or multi-file unit with `gcc`:
 
 ```bash
-# Single-file example (Sorting / HeapSort / Linked List)
-gcc -std=c99 labs/lab06-sorting-basics/lab6.c -o lab6
+# Single-file example (Sorting / HeapSort / Linked List; uses -std=gnu99 for POSIX gettimeofday on Linux)
+gcc -std=gnu99 labs/lab06-sorting-basics/lab6.c -o lab6
 ./lab6
 
 # QuickSort variants (portable C99 clock() timing)

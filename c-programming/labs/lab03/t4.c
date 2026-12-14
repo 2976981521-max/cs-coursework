@@ -26,11 +26,11 @@ int main()
 {
     int i;
     char ch;
-    float j; //ÉùÃ÷±äÁ¿
+    float j; //å£°æ˜å˜é‡
     scanf("%d%f %c",&i,&j,&ch);
     printf("%d is the ASCII code of '%c'.\n",ch,ch);
     printf("The value of i is %d.\n", i);
-    printf("The value of j is %0.1f.\n", j); //¸¡µãÊı±£ÁôÒ»Î»Ğ¡Êı
+    printf("The value of j is %0.1f.\n", j); //æµ®ç‚¹æ•°ä¿ç•™ä¸€ä½å°æ•°
     return 0;
 }
 
